@@ -1,0 +1,93 @@
+.hero-section{
+  min-height:100vh;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  padding:0; 
+}
+
+/* OVERRIDE CONTAINER BOOTSTRAP */
+.hero-section .container{
+  max-width:100%;
+  padding-left:0;
+  padding-right:0;
+}
+
+/* CARD HERO */
+.hero-card{
+  width:100%;
+  max-width:1200px; 
+  padding:80px 20px; 
+}
+
+/* JUDUL BESAR */
+.hero-title{
+  font-size:72px; 
+  line-height:1.2;
+}
+
+/* TAGLINE */
+.hero-tagline{
+  font-size:20px;
+  margin-top:15px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero-card{
+    padding:60px 20px;
+  }
+
+  .hero-title{
+    font-size:48px; 
+  }
+
+  .hero-tagline{
+    font-size:16px;
+  }
+}
+
+#certificates .row:last-child .col-12{
+  display:flex;
+  justify-content:center;
+}
+
+/* CARD CERTIFICATE */
+#certificates .row:last-child .cert-card{
+  width:100%;
+  max-width:900px;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:15px;
+}
+
+/* WRAPPER GAMBAR */
+#certificates .row:last-child .cert-img-wrapper{
+  width:100%;
+  height:400px;
+  overflow:hidden;
+  border-radius:20px;
+  background:#ffe6f1;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* GAMBAR */
+#certificates .row:last-child .cert-img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* MOBILE CERTIFICATE */
+@media(max-width:768px){
+  #certificates .row:last-child .cert-img-wrapper{
+    height:250px;
+  }
+}
